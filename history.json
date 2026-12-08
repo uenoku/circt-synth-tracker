@@ -1605424,109 +1605424,10 @@
   },
   {
     "date": "2026-12-08",
-    "circt_version": "CIRCT firtool-1.164.0-138-g14e98d361",
-    "yosys_version": "Yosys 0.71+211 (git sha1 bc7e35f27, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "circt_version": "CIRCT firtool-1.164.0-152-gc16398b05",
+    "yosys_version": "Yosys 0.71+218 (git sha1 6291ebf7e, Release, Clang /usr/bin/clang++ 21.1.8)",
     "circt": {
       "benchmarks": {
-        "behavioural_LeadOneDet_48": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/ELAU/48/tests/Output/LeadOneDet.test.tmp.opt.aig",
-          "gates": 336,
-          "num_inputs": 48,
-          "num_outputs": 48,
-          "depth": 16,
-          "area_asap7": 17,
-          "delay_asap7": 249,
-          "area_sky130": 1595,
-          "delay_sky130": 1480,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU",
-          "tv_status": "pass",
-          "tv_total": 16,
-          "tv_verified": 16,
-          "tv_results": [
-            {
-              "from": "tmpo5iufqdoLeadOneDet.test.tmp.mlir",
-              "to": "0_0_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_0_convert-comb-to-synth.mlir",
-              "to": "0_1_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_1_cse.mlir",
-              "to": "0_2_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_2_canonicalize.mlir",
-              "to": "0_3_comb-balance-mux.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_3_comb-balance-mux.mlir",
-              "to": "0_4_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_4_convert-comb-to-synth.mlir",
-              "to": "0_5_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_5_cse.mlir",
-              "to": "0_6_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_6_canonicalize.mlir",
-              "to": "0_7_synth-lower-word-to-bits.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_7_synth-lower-word-to-bits.mlir",
-              "to": "0_8_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_8_cse.mlir",
-              "to": "0_9_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_9_synth-lower-variadic.mlir",
-              "to": "0_10_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_10_synth-structural-hash.mlir",
-              "to": "0_11_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_11_canonicalize.mlir",
-              "to": "0_12_synth-maximum-and-cover.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_12_synth-maximum-and-cover.mlir",
-              "to": "0_13_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_13_synth-lower-variadic.mlir",
-              "to": "0_14_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmpa6nn1mgx.synth.mlir",
-              "status": "equiv"
-            }
-          ]
-        },
         "behavioural_DecC_48": {
           "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/ELAU/48/tests/Output/DecC.test.tmp.opt.aig",
           "gates": 771,
@@ -1605545,7 +1605446,7 @@
           "tv_verified": 14,
           "tv_results": [
             {
-              "from": "tmp_umdpyb5DecC.test.tmp.mlir",
+              "from": "tmpm0_xv03eDecC.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1605611,106 +1605512,7 @@
             },
             {
               "from": "0_12_synth-structural-hash.mlir",
-              "to": "tmp7jz1nn35.synth.mlir",
-              "status": "equiv"
-            }
-          ]
-        },
-        "behavioural_LeadZeroDet_48": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/ELAU/48/tests/Output/LeadZeroDet.test.tmp.opt.aig",
-          "gates": 336,
-          "num_inputs": 48,
-          "num_outputs": 48,
-          "depth": 16,
-          "area_asap7": 17,
-          "delay_asap7": 242,
-          "area_sky130": 1532,
-          "delay_sky130": 2008,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU",
-          "tv_status": "pass",
-          "tv_total": 16,
-          "tv_verified": 16,
-          "tv_results": [
-            {
-              "from": "tmpykdhe6l8LeadZeroDet.test.tmp.mlir",
-              "to": "0_0_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_0_convert-comb-to-synth.mlir",
-              "to": "0_1_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_1_cse.mlir",
-              "to": "0_2_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_2_canonicalize.mlir",
-              "to": "0_3_comb-balance-mux.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_3_comb-balance-mux.mlir",
-              "to": "0_4_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_4_convert-comb-to-synth.mlir",
-              "to": "0_5_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_5_cse.mlir",
-              "to": "0_6_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_6_canonicalize.mlir",
-              "to": "0_7_synth-lower-word-to-bits.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_7_synth-lower-word-to-bits.mlir",
-              "to": "0_8_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_8_cse.mlir",
-              "to": "0_9_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_9_synth-lower-variadic.mlir",
-              "to": "0_10_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_10_synth-structural-hash.mlir",
-              "to": "0_11_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_11_canonicalize.mlir",
-              "to": "0_12_synth-maximum-and-cover.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_12_synth-maximum-and-cover.mlir",
-              "to": "0_13_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_13_synth-lower-variadic.mlir",
-              "to": "0_14_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmpy2rysmeh.synth.mlir",
+              "to": "tmpmmkyr89f.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1605733,7 +1605535,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmpdhmxekg4MulUns.test.tmp.mlir",
+              "from": "tmpzs972hf7MulUns.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1605844,7 +1605646,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpx1dcyril.synth.mlir",
+              "to": "tmpor4o7yms.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1605867,7 +1605669,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmp2j5b8vmoAddSub.test.tmp.mlir",
+              "from": "tmpvgoyshzhAddSub.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1605953,7 +1605755,7 @@
             },
             {
               "from": "0_16_synth-structural-hash.mlir",
-              "to": "tmp6etcoj9a.synth.mlir",
+              "to": "tmpulscpya0.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1605976,7 +1605778,7 @@
           "tv_verified": 6,
           "tv_results": [
             {
-              "from": "tmpfuldce1uRedOr.test.tmp.mlir",
+              "from": "tmpt9fwti6nRedOr.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1606002,7 +1605804,7 @@
             },
             {
               "from": "0_4_synth-lower-variadic.mlir",
-              "to": "tmpja3r5y3q.synth.mlir",
+              "to": "tmpkbd85xys.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1606025,7 +1605827,7 @@
           "tv_verified": 20,
           "tv_results": [
             {
-              "from": "tmp8d0wpm_pAddSubC.test.tmp.mlir",
+              "from": "tmpvaayk6osAddSubC.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1606121,7 +1605923,7 @@
             },
             {
               "from": "0_18_synth-structural-hash.mlir",
-              "to": "tmpt2lws9lk.synth.mlir",
+              "to": "tmpbs9bluxq.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1606144,7 +1605946,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmp8bbr12tsAbsVal.test.tmp.mlir",
+              "from": "tmp3mx8ddtoAbsVal.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1606225,7 +1606027,7 @@
             },
             {
               "from": "0_15_synth-structural-hash.mlir",
-              "to": "tmpiczhd68x.synth.mlir",
+              "to": "tmptjqwgiw8.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1606248,7 +1606050,7 @@
           "tv_verified": 7,
           "tv_results": [
             {
-              "from": "tmpy0uuwpo7CmpEQ.test.tmp.mlir",
+              "from": "tmp88fzgu85CmpEQ.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1606279,7 +1606081,7 @@
             },
             {
               "from": "0_5_synth-lower-variadic.mlir",
-              "to": "tmp50ni_or_.synth.mlir",
+              "to": "tmpvey5a2sj.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1606302,7 +1606104,7 @@
           "tv_verified": 6,
           "tv_results": [
             {
-              "from": "tmprn7upx6bGray2Bin.test.tmp.mlir",
+              "from": "tmpiicxg0g1Gray2Bin.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1606333,7 +1606135,7 @@
             },
             {
               "from": "0_5_synth-structural-hash.mlir",
-              "to": "tmpumdodf3v.synth.mlir",
+              "to": "tmpjsp_f69c.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1606356,7 +1606158,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmp4a3fqr_uSubVZ.test.tmp.mlir",
+              "from": "tmpewfmbe2dSubVZ.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1606442,7 +1606244,7 @@
             },
             {
               "from": "0_16_synth-structural-hash.mlir",
-              "to": "tmpi831in6u.synth.mlir",
+              "to": "tmp73sepque.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1606465,7 +1606267,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmpej42u1zlSub.test.tmp.mlir",
+              "from": "tmp9u_h7zpbSub.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1606546,7 +1606348,7 @@
             },
             {
               "from": "0_15_synth-structural-hash.mlir",
-              "to": "tmpvi_rq_xo.synth.mlir",
+              "to": "tmp7p2gr2ml.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1606569,7 +1606371,7 @@
           "tv_verified": 16,
           "tv_results": [
             {
-              "from": "tmpjx04l202SumZeroDet.test.tmp.mlir",
+              "from": "tmp4tfgxon4SumZeroDet.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1606645,7 +1606447,7 @@
             },
             {
               "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmptz670afv.synth.mlir",
+              "to": "tmp6l3cn81t.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1606668,7 +1606470,7 @@
           "tv_verified": 16,
           "tv_results": [
             {
-              "from": "tmp65tx2u8oAddV.test.tmp.mlir",
+              "from": "tmp68zkrxgoAddV.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1606744,96 +1606546,7 @@
             },
             {
               "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmprem01_8d.synth.mlir",
-              "status": "equiv"
-            }
-          ]
-        },
-        "behavioural_Cnt_48": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/ELAU/48/tests/Output/Cnt.test.tmp.opt.aig",
-          "gates": 104,
-          "num_inputs": 18,
-          "num_outputs": 5,
-          "depth": 19,
-          "area_asap7": 3,
-          "delay_asap7": 220,
-          "area_sky130": 550,
-          "delay_sky130": 1291,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU",
-          "tv_status": "pass",
-          "tv_total": 14,
-          "tv_verified": 14,
-          "tv_results": [
-            {
-              "from": "tmpv69mqr6bCnt.test.tmp.mlir",
-              "to": "0_0_convert-comb-to-datapath.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_0_convert-comb-to-datapath.mlir",
-              "to": "0_1_convert-datapath-to-comb.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_1_convert-datapath-to-comb.mlir",
-              "to": "0_2_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_2_canonicalize.mlir",
-              "to": "0_3_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_3_convert-comb-to-synth.mlir",
-              "to": "0_4_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_4_cse.mlir",
-              "to": "0_5_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_5_canonicalize.mlir",
-              "to": "0_6_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_6_synth-lower-variadic.mlir",
-              "to": "0_7_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_7_convert-comb-to-synth.mlir",
-              "to": "0_8_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_8_cse.mlir",
-              "to": "0_9_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_9_canonicalize.mlir",
-              "to": "0_10_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_10_synth-structural-hash.mlir",
-              "to": "0_11_synth-maximum-and-cover.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_11_synth-maximum-and-cover.mlir",
-              "to": "0_12_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_12_synth-lower-variadic.mlir",
-              "to": "tmpv4pz6t1l.synth.mlir",
+              "to": "tmpo4c5_x2b.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1606856,7 +1606569,7 @@
           "tv_verified": 5,
           "tv_results": [
             {
-              "from": "tmp4xlvms9xRedXor.test.tmp.mlir",
+              "from": "tmpyjjuaybyRedXor.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1606877,7 +1606590,7 @@
             },
             {
               "from": "0_3_synth-structural-hash.mlir",
-              "to": "tmpamzgjw3o.synth.mlir",
+              "to": "tmpinrrlmre.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1606900,7 +1606613,7 @@
           "tv_verified": 6,
           "tv_results": [
             {
-              "from": "tmp_k0jfztpAllZeroDet.test.tmp.mlir",
+              "from": "tmpb569ezlmAllZeroDet.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1606926,7 +1606639,7 @@
             },
             {
               "from": "0_4_synth-lower-variadic.mlir",
-              "to": "tmpw2rc1kf6.synth.mlir",
+              "to": "tmpo6ogvi59.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1606949,7 +1606662,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmpd79xg4aoIncDecC.test.tmp.mlir",
+              "from": "tmpc7iwyk4gIncDecC.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1607030,7 +1606743,7 @@
             },
             {
               "from": "0_15_synth-structural-hash.mlir",
-              "to": "tmp7gq2hhgm.synth.mlir",
+              "to": "tmppqd_mh9b.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1607053,7 +1606766,7 @@
           "tv_verified": 19,
           "tv_results": [
             {
-              "from": "tmpv_v3gyutMulAddUns.test.tmp.mlir",
+              "from": "tmpvcokst1xMulAddUns.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1607164,7 +1606877,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpav05gp2w.synth.mlir",
+              "to": "tmpp8t1pn3w.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1607187,7 +1606900,7 @@
           "tv_verified": 13,
           "tv_results": [
             {
-              "from": "tmpjxnvw_3dAdd.test.tmp.mlir",
+              "from": "tmpgjjzjatnAdd.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1607248,7 +1606961,7 @@
             },
             {
               "from": "0_11_synth-structural-hash.mlir",
-              "to": "tmpm5tinlxa.synth.mlir",
+              "to": "tmp84vyx817.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1607271,7 +1606984,7 @@
           "tv_verified": 11,
           "tv_results": [
             {
-              "from": "tmp5w3ei7dgAddCsv.test.tmp.mlir",
+              "from": "tmpnz7i33giAddCsv.test.tmp.mlir",
               "to": "0_0_synth-lower-variadic.mlir",
               "status": "equiv"
             },
@@ -1607322,106 +1607035,7 @@
             },
             {
               "from": "0_9_synth-structural-hash.mlir",
-              "to": "tmpiu6f1eck.synth.mlir",
-              "status": "equiv"
-            }
-          ]
-        },
-        "behavioural_AddMop_48": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/ELAU/48/tests/Output/AddMop.test.tmp.opt.aig",
-          "gates": 1545,
-          "num_inputs": 192,
-          "num_outputs": 48,
-          "depth": 22,
-          "area_asap7": 78,
-          "delay_asap7": 373,
-          "area_sky130": 8726,
-          "delay_sky130": 2188,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU",
-          "tv_status": "pass",
-          "tv_total": 16,
-          "tv_verified": 16,
-          "tv_results": [
-            {
-              "from": "tmpo7tmq3zdAddMop.test.tmp.mlir",
-              "to": "0_0_convert-comb-to-datapath.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_0_convert-comb-to-datapath.mlir",
-              "to": "0_1_convert-datapath-to-comb.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_1_convert-datapath-to-comb.mlir",
-              "to": "0_2_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_2_canonicalize.mlir",
-              "to": "0_3_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_3_convert-comb-to-synth.mlir",
-              "to": "0_4_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_4_cse.mlir",
-              "to": "0_5_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_5_canonicalize.mlir",
-              "to": "0_6_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_6_synth-lower-variadic.mlir",
-              "to": "0_7_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_7_convert-comb-to-synth.mlir",
-              "to": "0_8_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_8_cse.mlir",
-              "to": "0_9_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_9_canonicalize.mlir",
-              "to": "0_10_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_10_synth-lower-variadic.mlir",
-              "to": "0_11_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_11_synth-structural-hash.mlir",
-              "to": "0_12_synth-maximum-and-cover.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_12_synth-maximum-and-cover.mlir",
-              "to": "0_13_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_13_synth-lower-variadic.mlir",
-              "to": "0_14_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmpll7nu8y4.synth.mlir",
+              "to": "tmpjoiahc3i.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1607444,7 +1607058,7 @@
           "tv_verified": 11,
           "tv_results": [
             {
-              "from": "tmphy7dqe49CmpEQGE.test.tmp.mlir",
+              "from": "tmpdr1lw7a_CmpEQGE.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1607495,7 +1607109,7 @@
             },
             {
               "from": "0_9_synth-structural-hash.mlir",
-              "to": "tmpf2dlr3ok.synth.mlir",
+              "to": "tmptlvvs3ro.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1607518,7 +1607132,7 @@
           "tv_verified": 15,
           "tv_results": [
             {
-              "from": "tmpufzt5grgAddMod2Nm1.test.tmp.mlir",
+              "from": "tmpjsplf7qsAddMod2Nm1.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1607589,7 +1607203,7 @@
             },
             {
               "from": "0_13_synth-structural-hash.mlir",
-              "to": "tmpjr9kokve.synth.mlir",
+              "to": "tmpntmp3xa2.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1607612,7 +1607226,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmpjqzjrftiSubCZ.test.tmp.mlir",
+              "from": "tmp6co5czqoSubCZ.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1607698,7 +1607312,7 @@
             },
             {
               "from": "0_16_synth-structural-hash.mlir",
-              "to": "tmp9r5mlv9w.synth.mlir",
+              "to": "tmp56t30f3w.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1607721,7 +1607335,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmpohhlg_18AddMulUns.test.tmp.mlir",
+              "from": "tmppb2fnyaoAddMulUns.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1607827,7 +1607441,7 @@
             },
             {
               "from": "0_20_synth-structural-hash.mlir",
-              "to": "tmptybo_u3p.synth.mlir",
+              "to": "tmpty8t21p5.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1607850,7 +1607464,7 @@
           "tv_verified": 8,
           "tv_results": [
             {
-              "from": "tmpnv8buwpwRedAnd.test.tmp.mlir",
+              "from": "tmpdy2mlh9rRedAnd.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1607886,7 +1607500,7 @@
             },
             {
               "from": "0_6_synth-lower-variadic.mlir",
-              "to": "tmpy61p95ty.synth.mlir",
+              "to": "tmpv7bluiup.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1607909,7 +1607523,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmp68xw1akaMulSgn.test.tmp.mlir",
+              "from": "tmplnn6p7k6MulSgn.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1608015,7 +1607629,7 @@
             },
             {
               "from": "0_20_synth-structural-hash.mlir",
-              "to": "tmpi_i21mmf.synth.mlir",
+              "to": "tmpa667x5e1.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1608038,7 +1607652,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmpoqm4_7o1SubC.test.tmp.mlir",
+              "from": "tmpogje1s6jSubC.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1608119,7 +1607733,7 @@
             },
             {
               "from": "0_15_synth-structural-hash.mlir",
-              "to": "tmpsuwaxkrb.synth.mlir",
+              "to": "tmpzha2rwvi.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1608142,7 +1607756,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmpa069q4gtSubV.test.tmp.mlir",
+              "from": "tmpnz2wrdygSubV.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1608223,7 +1607837,7 @@
             },
             {
               "from": "0_15_synth-structural-hash.mlir",
-              "to": "tmpo5laz4rj.synth.mlir",
+              "to": "tmp6k8gp2hw.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1608246,7 +1607860,7 @@
           "tv_verified": 7,
           "tv_results": [
             {
-              "from": "tmpkvqxk0g2FullAdder.test.tmp.mlir",
+              "from": "tmpqr_8_0j0FullAdder.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1608277,106 +1607891,7 @@
             },
             {
               "from": "0_5_synth-structural-hash.mlir",
-              "to": "tmpipxmnbns.synth.mlir",
-              "status": "equiv"
-            }
-          ]
-        },
-        "behavioural_LeadSignDet_48": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/ELAU/48/tests/Output/LeadSignDet.test.tmp.opt.aig",
-          "gates": 483,
-          "num_inputs": 48,
-          "num_outputs": 48,
-          "depth": 18,
-          "area_asap7": 25,
-          "delay_asap7": 340,
-          "area_sky130": 2187,
-          "delay_sky130": 1889,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU",
-          "tv_status": "pass",
-          "tv_total": 16,
-          "tv_verified": 16,
-          "tv_results": [
-            {
-              "from": "tmp8jm5ido0LeadSignDet.test.tmp.mlir",
-              "to": "0_0_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_0_convert-comb-to-synth.mlir",
-              "to": "0_1_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_1_cse.mlir",
-              "to": "0_2_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_2_canonicalize.mlir",
-              "to": "0_3_comb-balance-mux.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_3_comb-balance-mux.mlir",
-              "to": "0_4_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_4_convert-comb-to-synth.mlir",
-              "to": "0_5_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_5_cse.mlir",
-              "to": "0_6_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_6_canonicalize.mlir",
-              "to": "0_7_synth-lower-word-to-bits.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_7_synth-lower-word-to-bits.mlir",
-              "to": "0_8_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_8_cse.mlir",
-              "to": "0_9_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_9_synth-lower-variadic.mlir",
-              "to": "0_10_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_10_synth-structural-hash.mlir",
-              "to": "0_11_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_11_canonicalize.mlir",
-              "to": "0_12_synth-maximum-and-cover.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_12_synth-maximum-and-cover.mlir",
-              "to": "0_13_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_13_synth-lower-variadic.mlir",
-              "to": "0_14_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmpjkfofck8.synth.mlir",
+              "to": "tmp1ko9gs3d.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1608399,7 +1607914,7 @@
           "tv_verified": 15,
           "tv_results": [
             {
-              "from": "tmpf50mdn6rAddC.test.tmp.mlir",
+              "from": "tmp81jtp_ykAddC.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1608470,7 +1607985,7 @@
             },
             {
               "from": "0_13_synth-structural-hash.mlir",
-              "to": "tmpm2wfyvig.synth.mlir",
+              "to": "tmpvx_tpi9m.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1608493,7 +1608008,7 @@
           "tv_verified": 15,
           "tv_results": [
             {
-              "from": "tmp974eindaAddMod2Nm1s0.test.tmp.mlir",
+              "from": "tmpkjhj7909AddMod2Nm1s0.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1608564,7 +1608079,7 @@
             },
             {
               "from": "0_13_synth-structural-hash.mlir",
-              "to": "tmp21ghwap5.synth.mlir",
+              "to": "tmpp52r4bbl.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1608587,7 +1608102,7 @@
           "tv_verified": 19,
           "tv_results": [
             {
-              "from": "tmpr2pwy3gfMulAddSgn.test.tmp.mlir",
+              "from": "tmplipb35n0MulAddSgn.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1608698,7 +1608213,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmp1w_9sn7v.synth.mlir",
+              "to": "tmpb8sqnu1_.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1608721,7 +1608236,7 @@
           "tv_verified": 8,
           "tv_results": [
             {
-              "from": "tmpn9fmapq5AllOneDet.test.tmp.mlir",
+              "from": "tmp5tk89edeAllOneDet.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1608757,7 +1608272,7 @@
             },
             {
               "from": "0_6_synth-lower-variadic.mlir",
-              "to": "tmpk53zish2.synth.mlir",
+              "to": "tmp2xsnjmaj.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1608780,7 +1608295,7 @@
           "tv_verified": 13,
           "tv_results": [
             {
-              "from": "tmpk5tswsu6Dec.test.tmp.mlir",
+              "from": "tmpt8z5t54uDec.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1608841,7 +1608356,7 @@
             },
             {
               "from": "0_11_synth-structural-hash.mlir",
-              "to": "tmpal4anzz5.synth.mlir",
+              "to": "tmp21dfu9hm.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1608864,7 +1608379,7 @@
           "tv_verified": 16,
           "tv_results": [
             {
-              "from": "tmpwf2bi0k0IncDec.test.tmp.mlir",
+              "from": "tmp4u4l7mpdIncDec.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1608940,7 +1608455,7 @@
             },
             {
               "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmpcpbiafre.synth.mlir",
+              "to": "tmpn40bsdhl.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1608963,7 +1608478,7 @@
           "tv_verified": 6,
           "tv_results": [
             {
-              "from": "tmpbcoxuna4Bin2Gray.test.tmp.mlir",
+              "from": "tmpu8vqf33zBin2Gray.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1608989,7 +1608504,7 @@
             },
             {
               "from": "0_4_canonicalize.mlir",
-              "to": "tmpx008zate.synth.mlir",
+              "to": "tmptv5m90fm.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1609012,7 +1608527,7 @@
           "tv_verified": 12,
           "tv_results": [
             {
-              "from": "tmpcrd3dx4dInc.test.tmp.mlir",
+              "from": "tmph7mvrqntInc.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1609068,7 +1608583,7 @@
             },
             {
               "from": "0_10_synth-structural-hash.mlir",
-              "to": "tmp5he1az0s.synth.mlir",
+              "to": "tmp4wwvca9p.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1609091,7 +1608606,7 @@
           "tv_verified": 15,
           "tv_results": [
             {
-              "from": "tmpbbg_if26Decode.test.tmp.mlir",
+              "from": "tmphx8khdkiDecode.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1609162,7 +1608677,7 @@
             },
             {
               "from": "0_13_synth-structural-hash.mlir",
-              "to": "tmp7gl4ssmr.synth.mlir",
+              "to": "tmp8ps9x2nc.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1609185,7 +1608700,7 @@
           "tv_verified": 16,
           "tv_results": [
             {
-              "from": "tmpviqltvopNeg.test.tmp.mlir",
+              "from": "tmp9rgx9mehNeg.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1609261,7 +1608776,7 @@
             },
             {
               "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmp__11w887.synth.mlir",
+              "to": "tmpb0ic8f8c.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1609284,7 +1608799,7 @@
           "tv_verified": 21,
           "tv_results": [
             {
-              "from": "tmpw8hw897xAddSubV.test.tmp.mlir",
+              "from": "tmpr9ty1thyAddSubV.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1609385,7 +1608900,7 @@
             },
             {
               "from": "0_19_synth-structural-hash.mlir",
-              "to": "tmp2kdy_s94.synth.mlir",
+              "to": "tmpi10noen7.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1609408,7 +1608923,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmpsrybfqicNegC.test.tmp.mlir",
+              "from": "tmpoh0_8ik7NegC.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1609489,7 +1609004,7 @@
             },
             {
               "from": "0_15_synth-structural-hash.mlir",
-              "to": "tmp1pnn5y2f.synth.mlir",
+              "to": "tmpsh7qwv_o.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1609512,7 +1609027,7 @@
           "tv_verified": 15,
           "tv_results": [
             {
-              "from": "tmplzvr576lAddCfast.test.tmp.mlir",
+              "from": "tmpzgl8fu4qAddCfast.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1609583,86 +1609098,7 @@
             },
             {
               "from": "0_13_synth-structural-hash.mlir",
-              "to": "tmpc3fl8gdr.synth.mlir",
-              "status": "equiv"
-            }
-          ]
-        },
-        "behavioural_Log2_48": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/ELAU/48/tests/Output/Log2.test.tmp.opt.aig",
-          "gates": 237,
-          "num_inputs": 48,
-          "num_outputs": 6,
-          "depth": 11,
-          "area_asap7": 10,
-          "delay_asap7": 179,
-          "area_sky130": 902,
-          "delay_sky130": 1191,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU",
-          "tv_status": "pass",
-          "tv_total": 12,
-          "tv_verified": 12,
-          "tv_results": [
-            {
-              "from": "tmpnh2pj2tbLog2.test.tmp.mlir",
-              "to": "0_0_comb-balance-mux.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_0_comb-balance-mux.mlir",
-              "to": "0_1_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_1_convert-comb-to-synth.mlir",
-              "to": "0_2_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_2_canonicalize.mlir",
-              "to": "0_3_synth-lower-word-to-bits.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_3_synth-lower-word-to-bits.mlir",
-              "to": "0_4_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_4_cse.mlir",
-              "to": "0_5_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_5_synth-lower-variadic.mlir",
-              "to": "0_6_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_6_synth-structural-hash.mlir",
-              "to": "0_7_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_7_canonicalize.mlir",
-              "to": "0_8_synth-maximum-and-cover.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_8_synth-maximum-and-cover.mlir",
-              "to": "0_9_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_9_synth-lower-variadic.mlir",
-              "to": "0_10_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_10_synth-structural-hash.mlir",
-              "to": "tmpkz7z6ykl.synth.mlir",
+              "to": "tmpwmkv1952.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1609685,7 +1609121,7 @@
           "tv_verified": 11,
           "tv_results": [
             {
-              "from": "tmpfdl3uwmvIncC.test.tmp.mlir",
+              "from": "tmp5c5n5dqyIncC.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1609736,7 +1609172,7 @@
             },
             {
               "from": "0_9_synth-structural-hash.mlir",
-              "to": "tmpc2zn76jj.synth.mlir",
+              "to": "tmpfo60gub5.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1609759,7 +1609195,7 @@
           "tv_verified": 7,
           "tv_results": [
             {
-              "from": "tmpw5e5pywuCmpGE.test.tmp.mlir",
+              "from": "tmpkcfit1i9CmpGE.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1609790,7 +1609226,7 @@
             },
             {
               "from": "0_5_synth-structural-hash.mlir",
-              "to": "tmpm06ukrtm.synth.mlir",
+              "to": "tmp_42kvrxx.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1609813,7 +1609249,7 @@
           "tv_verified": 11,
           "tv_results": [
             {
-              "from": "tmpjetw69qnDecode.test.tmp.mlir",
+              "from": "tmpyoox395tDecode.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1609864,7 +1609300,7 @@
             },
             {
               "from": "0_9_canonicalize.mlir",
-              "to": "tmpqns5ca6o.synth.mlir",
+              "to": "tmpx2j8m14c.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1609887,7 +1609323,7 @@
           "tv_verified": 13,
           "tv_results": [
             {
-              "from": "tmpcp0hlo94Dec.test.tmp.mlir",
+              "from": "tmpjgx6sjirDec.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1609948,7 +1609384,7 @@
             },
             {
               "from": "0_11_synth-structural-hash.mlir",
-              "to": "tmp4at4l36e.synth.mlir",
+              "to": "tmpro5e5sob.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1609971,7 +1609407,7 @@
           "tv_verified": 20,
           "tv_results": [
             {
-              "from": "tmp1oaw5xs6AddSubC.test.tmp.mlir",
+              "from": "tmpmoziu_sfAddSubC.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1610067,7 +1609503,7 @@
             },
             {
               "from": "0_18_synth-structural-hash.mlir",
-              "to": "tmp82g9ream.synth.mlir",
+              "to": "tmpg5yp1cw4.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1610090,7 +1609526,7 @@
           "tv_verified": 16,
           "tv_results": [
             {
-              "from": "tmpliovb4qfAddV.test.tmp.mlir",
+              "from": "tmpzx5ufeybAddV.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1610166,7 +1609602,7 @@
             },
             {
               "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmpq3ag3_rw.synth.mlir",
+              "to": "tmpoqu667th.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1610189,7 +1609625,7 @@
           "tv_verified": 20,
           "tv_results": [
             {
-              "from": "tmpacq_5z93AddMulUns.test.tmp.mlir",
+              "from": "tmpzlzpb2_tAddMulUns.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1610300,96 +1609736,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmp6w6x880n.synth.mlir",
-              "status": "equiv"
-            }
-          ]
-        },
-        "behavioural_LeadOneDet_16": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/ELAU/16/tests/Output/LeadOneDet.test.tmp.opt.aig",
-          "gates": 106,
-          "num_inputs": 16,
-          "num_outputs": 16,
-          "depth": 18,
-          "area_asap7": 5,
-          "delay_asap7": 190,
-          "area_sky130": 447,
-          "delay_sky130": 1223,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU",
-          "tv_status": "pass",
-          "tv_total": 14,
-          "tv_verified": 14,
-          "tv_results": [
-            {
-              "from": "tmpszo5oa_tLeadOneDet.test.tmp.mlir",
-              "to": "0_0_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_0_convert-comb-to-synth.mlir",
-              "to": "0_1_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_1_cse.mlir",
-              "to": "0_2_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_2_canonicalize.mlir",
-              "to": "0_3_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_3_convert-comb-to-synth.mlir",
-              "to": "0_4_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_4_cse.mlir",
-              "to": "0_5_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_5_canonicalize.mlir",
-              "to": "0_6_synth-lower-word-to-bits.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_6_synth-lower-word-to-bits.mlir",
-              "to": "0_7_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_7_cse.mlir",
-              "to": "0_8_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_8_synth-structural-hash.mlir",
-              "to": "0_9_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_9_canonicalize.mlir",
-              "to": "0_10_synth-maximum-and-cover.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_10_synth-maximum-and-cover.mlir",
-              "to": "0_11_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_11_synth-lower-variadic.mlir",
-              "to": "0_12_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_12_synth-structural-hash.mlir",
-              "to": "tmp6yp4vpv6.synth.mlir",
+              "to": "tmpxsetily2.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1610412,7 +1609759,7 @@
           "tv_verified": 6,
           "tv_results": [
             {
-              "from": "tmpe6dpu4k0RedOr.test.tmp.mlir",
+              "from": "tmpk2x72jdtRedOr.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1610438,96 +1609785,7 @@
             },
             {
               "from": "0_4_synth-lower-variadic.mlir",
-              "to": "tmpamw_ardi.synth.mlir",
-              "status": "equiv"
-            }
-          ]
-        },
-        "behavioural_Cnt_16": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/ELAU/16/tests/Output/Cnt.test.tmp.opt.aig",
-          "gates": 104,
-          "num_inputs": 18,
-          "num_outputs": 5,
-          "depth": 19,
-          "area_asap7": 3,
-          "delay_asap7": 220,
-          "area_sky130": 550,
-          "delay_sky130": 1291,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU",
-          "tv_status": "pass",
-          "tv_total": 14,
-          "tv_verified": 14,
-          "tv_results": [
-            {
-              "from": "tmphxk7xlg4Cnt.test.tmp.mlir",
-              "to": "0_0_convert-comb-to-datapath.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_0_convert-comb-to-datapath.mlir",
-              "to": "0_1_convert-datapath-to-comb.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_1_convert-datapath-to-comb.mlir",
-              "to": "0_2_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_2_canonicalize.mlir",
-              "to": "0_3_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_3_convert-comb-to-synth.mlir",
-              "to": "0_4_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_4_cse.mlir",
-              "to": "0_5_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_5_canonicalize.mlir",
-              "to": "0_6_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_6_synth-lower-variadic.mlir",
-              "to": "0_7_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_7_convert-comb-to-synth.mlir",
-              "to": "0_8_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_8_cse.mlir",
-              "to": "0_9_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_9_canonicalize.mlir",
-              "to": "0_10_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_10_synth-structural-hash.mlir",
-              "to": "0_11_synth-maximum-and-cover.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_11_synth-maximum-and-cover.mlir",
-              "to": "0_12_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_12_synth-lower-variadic.mlir",
-              "to": "tmp20etofjm.synth.mlir",
+              "to": "tmp01oeiwhc.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1610550,7 +1609808,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmp56g74z51MulUns.test.tmp.mlir",
+              "from": "tmpa2mbn8fuMulUns.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1610651,7 +1609909,7 @@
             },
             {
               "from": "0_19_synth-structural-hash.mlir",
-              "to": "tmpplbi_n_2.synth.mlir",
+              "to": "tmpw45blau7.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1610674,7 +1609932,7 @@
           "tv_verified": 7,
           "tv_results": [
             {
-              "from": "tmp7v4r2tlfFullAdder.test.tmp.mlir",
+              "from": "tmpzybhh1z5FullAdder.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1610705,96 +1609963,7 @@
             },
             {
               "from": "0_5_synth-structural-hash.mlir",
-              "to": "tmpw7ndegrg.synth.mlir",
-              "status": "equiv"
-            }
-          ]
-        },
-        "behavioural_LeadSignDet_16": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/ELAU/16/tests/Output/LeadSignDet.test.tmp.opt.aig",
-          "gates": 144,
-          "num_inputs": 16,
-          "num_outputs": 16,
-          "depth": 19,
-          "area_asap7": 7,
-          "delay_asap7": 252,
-          "area_sky130": 643,
-          "delay_sky130": 1578,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU",
-          "tv_status": "pass",
-          "tv_total": 14,
-          "tv_verified": 14,
-          "tv_results": [
-            {
-              "from": "tmpb76m7_viLeadSignDet.test.tmp.mlir",
-              "to": "0_0_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_0_convert-comb-to-synth.mlir",
-              "to": "0_1_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_1_cse.mlir",
-              "to": "0_2_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_2_canonicalize.mlir",
-              "to": "0_3_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_3_convert-comb-to-synth.mlir",
-              "to": "0_4_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_4_cse.mlir",
-              "to": "0_5_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_5_canonicalize.mlir",
-              "to": "0_6_synth-lower-word-to-bits.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_6_synth-lower-word-to-bits.mlir",
-              "to": "0_7_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_7_cse.mlir",
-              "to": "0_8_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_8_synth-structural-hash.mlir",
-              "to": "0_9_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_9_canonicalize.mlir",
-              "to": "0_10_synth-maximum-and-cover.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_10_synth-maximum-and-cover.mlir",
-              "to": "0_11_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_11_synth-lower-variadic.mlir",
-              "to": "0_12_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_12_synth-structural-hash.mlir",
-              "to": "tmpsn33i9ay.synth.mlir",
+              "to": "tmpchy07l9e.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1610817,7 +1609986,7 @@
           "tv_verified": 14,
           "tv_results": [
             {
-              "from": "tmpq1fmzmyxAddMod2Nm1.test.tmp.mlir",
+              "from": "tmptcbrwzatAddMod2Nm1.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1610883,7 +1610052,7 @@
             },
             {
               "from": "0_12_synth-structural-hash.mlir",
-              "to": "tmpmjeepwm9.synth.mlir",
+              "to": "tmpwkjqeoo2.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1610906,7 +1610075,7 @@
           "tv_verified": 15,
           "tv_results": [
             {
-              "from": "tmpd1bctz8sAddMod2Nm1s0.test.tmp.mlir",
+              "from": "tmpcz_lau8pAddMod2Nm1s0.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1610977,7 +1610146,7 @@
             },
             {
               "from": "0_13_synth-structural-hash.mlir",
-              "to": "tmp80vs__7d.synth.mlir",
+              "to": "tmp180cviqu.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1611000,7 +1610169,7 @@
           "tv_verified": 4,
           "tv_results": [
             {
-              "from": "tmp8qlojyhyRedXor.test.tmp.mlir",
+              "from": "tmpe6qt50qbRedXor.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1611016,7 +1610185,7 @@
             },
             {
               "from": "0_2_convert-comb-to-synth.mlir",
-              "to": "tmpjlhjowa8.synth.mlir",
+              "to": "tmpdapirgpm.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1611039,7 +1610208,7 @@
           "tv_verified": 15,
           "tv_results": [
             {
-              "from": "tmpm_hngdwyAddCfast.test.tmp.mlir",
+              "from": "tmpq3pes79dAddCfast.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1611110,7 +1610279,7 @@
             },
             {
               "from": "0_13_synth-structural-hash.mlir",
-              "to": "tmpzj4ycoos.synth.mlir",
+              "to": "tmpggkrg0wc.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1611133,7 +1610302,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmp196xv4prIncDecC.test.tmp.mlir",
+              "from": "tmp0h5sxo7kIncDecC.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1611214,7 +1610383,7 @@
             },
             {
               "from": "0_15_synth-structural-hash.mlir",
-              "to": "tmpr7yo1ml9.synth.mlir",
+              "to": "tmpxuqrqa4j.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1611237,7 +1610406,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmp08mkbv_jAbsVal.test.tmp.mlir",
+              "from": "tmp0dxya1grAbsVal.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1611318,7 +1610487,7 @@
             },
             {
               "from": "0_15_synth-structural-hash.mlir",
-              "to": "tmp1ne2ik0w.synth.mlir",
+              "to": "tmp50i4tyyx.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1611341,7 +1610510,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmpwbihumw5SubV.test.tmp.mlir",
+              "from": "tmpezz75n0jSubV.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1611422,7 +1610591,7 @@
             },
             {
               "from": "0_15_synth-structural-hash.mlir",
-              "to": "tmp2k6ps_zc.synth.mlir",
+              "to": "tmp_7rm4v7u.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1611445,7 +1610614,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmp58l2dvhkSub.test.tmp.mlir",
+              "from": "tmpdnecs4wwSub.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1611526,7 +1610695,7 @@
             },
             {
               "from": "0_15_synth-structural-hash.mlir",
-              "to": "tmpd8_8ohsc.synth.mlir",
+              "to": "tmpi4lq_xvt.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1611549,7 +1610718,7 @@
           "tv_verified": 15,
           "tv_results": [
             {
-              "from": "tmpmc5wfso8AddC.test.tmp.mlir",
+              "from": "tmpxc8mibvkAddC.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1611620,7 +1610789,7 @@
             },
             {
               "from": "0_13_synth-structural-hash.mlir",
-              "to": "tmp3rq_qrnm.synth.mlir",
+              "to": "tmpe7i7fcey.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1611643,7 +1610812,7 @@
           "tv_verified": 7,
           "tv_results": [
             {
-              "from": "tmpirts7y5cCmpEQ.test.tmp.mlir",
+              "from": "tmpr8vm396qCmpEQ.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1611674,7 +1610843,7 @@
             },
             {
               "from": "0_5_synth-lower-variadic.mlir",
-              "to": "tmpi8ef3k_s.synth.mlir",
+              "to": "tmpd9dpsle4.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1611697,7 +1610866,7 @@
           "tv_verified": 22,
           "tv_results": [
             {
-              "from": "tmpnsh3o7fhAddSubV.test.tmp.mlir",
+              "from": "tmp8bf7rk4rAddSubV.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1611803,7 +1610972,7 @@
             },
             {
               "from": "0_20_synth-structural-hash.mlir",
-              "to": "tmpxrv1cnlr.synth.mlir",
+              "to": "tmptb1amuiw.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1611826,7 +1610995,7 @@
           "tv_verified": 7,
           "tv_results": [
             {
-              "from": "tmpglfdq3m_Gray2Bin.test.tmp.mlir",
+              "from": "tmpohzsraobGray2Bin.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1611857,7 +1611026,7 @@
             },
             {
               "from": "0_5_synth-structural-hash.mlir",
-              "to": "tmpomre4bz_.synth.mlir",
+              "to": "tmpaf0vvu1u.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1611880,7 +1611049,7 @@
           "tv_verified": 20,
           "tv_results": [
             {
-              "from": "tmp84dxttmmMulAddSgn.test.tmp.mlir",
+              "from": "tmpbjknsbqyMulAddSgn.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1611986,7 +1611155,7 @@
             },
             {
               "from": "0_20_synth-structural-hash.mlir",
-              "to": "tmpbbik4ct2.synth.mlir",
+              "to": "tmp7qk0qjbj.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1612009,7 +1611178,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmp5halg1h4SubC.test.tmp.mlir",
+              "from": "tmpthu__sa4SubC.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1612090,7 +1611259,7 @@
             },
             {
               "from": "0_15_synth-structural-hash.mlir",
-              "to": "tmp4v37vqog.synth.mlir",
+              "to": "tmp1bgaa9nm.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1612113,7 +1611282,7 @@
           "tv_verified": 13,
           "tv_results": [
             {
-              "from": "tmpn7y06evjAdd.test.tmp.mlir",
+              "from": "tmp__nsjw87Add.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1612174,7 +1611343,7 @@
             },
             {
               "from": "0_11_synth-structural-hash.mlir",
-              "to": "tmpvjiq1bqp.synth.mlir",
+              "to": "tmp1371mt01.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1612197,7 +1611366,7 @@
           "tv_verified": 8,
           "tv_results": [
             {
-              "from": "tmpz38srrpaAllOneDet.test.tmp.mlir",
+              "from": "tmpgcovil4lAllOneDet.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1612233,7 +1611402,7 @@
             },
             {
               "from": "0_6_synth-lower-variadic.mlir",
-              "to": "tmp9eisehqb.synth.mlir",
+              "to": "tmpqom0800_.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1612256,7 +1611425,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmpvnkrng9oSubCZ.test.tmp.mlir",
+              "from": "tmp9i8uftx2SubCZ.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1612342,7 +1611511,7 @@
             },
             {
               "from": "0_16_synth-structural-hash.mlir",
-              "to": "tmpt2px1j7m.synth.mlir",
+              "to": "tmpyp7k1dx2.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1612365,7 +1611534,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmpa55kbbt0SubVZ.test.tmp.mlir",
+              "from": "tmpx0iy6z7rSubVZ.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1612451,7 +1611620,7 @@
             },
             {
               "from": "0_16_synth-structural-hash.mlir",
-              "to": "tmpoh41fc_f.synth.mlir",
+              "to": "tmpyc2kdj2n.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1612474,7 +1611643,7 @@
           "tv_verified": 12,
           "tv_results": [
             {
-              "from": "tmph8xv4gnzCmpEQGE.test.tmp.mlir",
+              "from": "tmp319wvst9CmpEQGE.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1612530,7 +1611699,7 @@
             },
             {
               "from": "0_10_synth-structural-hash.mlir",
-              "to": "tmpsbvvvxus.synth.mlir",
+              "to": "tmpbik2dnfv.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1612553,7 +1611722,7 @@
           "tv_verified": 6,
           "tv_results": [
             {
-              "from": "tmplvsuiih2AllZeroDet.test.tmp.mlir",
+              "from": "tmpmcxfqyebAllZeroDet.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1612579,7 +1611748,7 @@
             },
             {
               "from": "0_4_synth-lower-variadic.mlir",
-              "to": "tmpmbh3kav8.synth.mlir",
+              "to": "tmp5tx_33yk.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1612602,7 +1611771,7 @@
           "tv_verified": 8,
           "tv_results": [
             {
-              "from": "tmprc193_2qCmpGE.test.tmp.mlir",
+              "from": "tmpola_3ghsCmpGE.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1612638,7 +1611807,7 @@
             },
             {
               "from": "0_6_synth-structural-hash.mlir",
-              "to": "tmpi1t5f725.synth.mlir",
+              "to": "tmp_4c8y9_g.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1612661,7 +1611830,7 @@
           "tv_verified": 8,
           "tv_results": [
             {
-              "from": "tmpt3kv511wRedAnd.test.tmp.mlir",
+              "from": "tmpgjumayofRedAnd.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1612697,7 +1611866,7 @@
             },
             {
               "from": "0_6_synth-lower-variadic.mlir",
-              "to": "tmpbp06ik4_.synth.mlir",
+              "to": "tmphiwfnck9.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1612720,7 +1611889,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmpprbj51omNegC.test.tmp.mlir",
+              "from": "tmput6ycg8nNegC.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1612801,106 +1611970,7 @@
             },
             {
               "from": "0_15_synth-structural-hash.mlir",
-              "to": "tmpafe1wbwg.synth.mlir",
-              "status": "equiv"
-            }
-          ]
-        },
-        "behavioural_AddMop_16": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/ELAU/16/tests/Output/AddMop.test.tmp.opt.aig",
-          "gates": 369,
-          "num_inputs": 64,
-          "num_outputs": 16,
-          "depth": 19,
-          "area_asap7": 17,
-          "delay_asap7": 329,
-          "area_sky130": 2107,
-          "delay_sky130": 1861,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU",
-          "tv_status": "pass",
-          "tv_total": 16,
-          "tv_verified": 16,
-          "tv_results": [
-            {
-              "from": "tmp0i705zaoAddMop.test.tmp.mlir",
-              "to": "0_0_convert-comb-to-datapath.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_0_convert-comb-to-datapath.mlir",
-              "to": "0_1_convert-datapath-to-comb.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_1_convert-datapath-to-comb.mlir",
-              "to": "0_2_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_2_canonicalize.mlir",
-              "to": "0_3_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_3_convert-comb-to-synth.mlir",
-              "to": "0_4_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_4_cse.mlir",
-              "to": "0_5_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_5_canonicalize.mlir",
-              "to": "0_6_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_6_synth-lower-variadic.mlir",
-              "to": "0_7_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_7_convert-comb-to-synth.mlir",
-              "to": "0_8_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_8_cse.mlir",
-              "to": "0_9_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_9_canonicalize.mlir",
-              "to": "0_10_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_10_synth-lower-variadic.mlir",
-              "to": "0_11_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_11_synth-structural-hash.mlir",
-              "to": "0_12_synth-maximum-and-cover.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_12_synth-maximum-and-cover.mlir",
-              "to": "0_13_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_13_synth-lower-variadic.mlir",
-              "to": "0_14_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmpip82zuzx.synth.mlir",
+              "to": "tmpxjhh1ol1.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1612923,7 +1611993,7 @@
           "tv_verified": 16,
           "tv_results": [
             {
-              "from": "tmphk982xykSumZeroDet.test.tmp.mlir",
+              "from": "tmpfo39x65sSumZeroDet.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1612999,7 +1612069,7 @@
             },
             {
               "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmpw0kl_k1e.synth.mlir",
+              "to": "tmpma2qzm6y.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1613022,7 +1612092,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmpc50p31heAddSub.test.tmp.mlir",
+              "from": "tmpre3u9yu9AddSub.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1613108,76 +1612178,7 @@
             },
             {
               "from": "0_16_synth-structural-hash.mlir",
-              "to": "tmpseoaxn9i.synth.mlir",
-              "status": "equiv"
-            }
-          ]
-        },
-        "behavioural_Log2_16": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/ELAU/16/tests/Output/Log2.test.tmp.opt.aig",
-          "gates": 68,
-          "num_inputs": 16,
-          "num_outputs": 4,
-          "depth": 15,
-          "area_asap7": 2,
-          "delay_asap7": 166,
-          "area_sky130": 183,
-          "delay_sky130": 874,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU",
-          "tv_status": "pass",
-          "tv_total": 10,
-          "tv_verified": 10,
-          "tv_results": [
-            {
-              "from": "tmplyvj5bdpLog2.test.tmp.mlir",
-              "to": "0_0_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_0_convert-comb-to-synth.mlir",
-              "to": "0_1_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_1_canonicalize.mlir",
-              "to": "0_2_synth-lower-word-to-bits.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_2_synth-lower-word-to-bits.mlir",
-              "to": "0_3_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_3_cse.mlir",
-              "to": "0_4_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_4_synth-structural-hash.mlir",
-              "to": "0_5_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_5_canonicalize.mlir",
-              "to": "0_6_synth-maximum-and-cover.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_6_synth-maximum-and-cover.mlir",
-              "to": "0_7_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_7_synth-lower-variadic.mlir",
-              "to": "0_8_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_8_synth-structural-hash.mlir",
-              "to": "tmph9joea1a.synth.mlir",
+              "to": "tmpezpy4mqz.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1613200,7 +1612201,7 @@
           "tv_verified": 12,
           "tv_results": [
             {
-              "from": "tmppwk9gnysInc.test.tmp.mlir",
+              "from": "tmppne61v5fInc.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1613256,7 +1612257,7 @@
             },
             {
               "from": "0_10_synth-structural-hash.mlir",
-              "to": "tmph7bx5q0h.synth.mlir",
+              "to": "tmp1hvxmhyv.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1613279,7 +1612280,7 @@
           "tv_verified": 16,
           "tv_results": [
             {
-              "from": "tmptw1bqb7vNeg.test.tmp.mlir",
+              "from": "tmp0ta3n8z8Neg.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1613355,7 +1612356,7 @@
             },
             {
               "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmpxx531tv6.synth.mlir",
+              "to": "tmp2nnkg21_.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1613378,7 +1612379,7 @@
           "tv_verified": 16,
           "tv_results": [
             {
-              "from": "tmp1595qqzoIncDec.test.tmp.mlir",
+              "from": "tmpfoklltxkIncDec.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1613454,7 +1612455,7 @@
             },
             {
               "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmp9anso4ui.synth.mlir",
+              "to": "tmpc3kn26g4.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1613477,7 +1612478,7 @@
           "tv_verified": 14,
           "tv_results": [
             {
-              "from": "tmp22k7bt14DecC.test.tmp.mlir",
+              "from": "tmp582zc7siDecC.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1613543,7 +1612544,7 @@
             },
             {
               "from": "0_12_synth-structural-hash.mlir",
-              "to": "tmp95o9hjbs.synth.mlir",
+              "to": "tmpai6g2abu.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1613566,7 +1612567,7 @@
           "tv_verified": 11,
           "tv_results": [
             {
-              "from": "tmphx49056cIncC.test.tmp.mlir",
+              "from": "tmpr_cplmjiIncC.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1613617,7 +1612618,7 @@
             },
             {
               "from": "0_9_synth-structural-hash.mlir",
-              "to": "tmpfzfclfji.synth.mlir",
+              "to": "tmpidqg79xc.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1613640,7 +1612641,7 @@
           "tv_verified": 20,
           "tv_results": [
             {
-              "from": "tmppnxh1nlpMulAddUns.test.tmp.mlir",
+              "from": "tmplowq59ycMulAddUns.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1613746,7 +1612747,7 @@
             },
             {
               "from": "0_20_synth-structural-hash.mlir",
-              "to": "tmpg8jgs1ik.synth.mlir",
+              "to": "tmpdlc836t4.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1613769,7 +1612770,7 @@
           "tv_verified": 11,
           "tv_results": [
             {
-              "from": "tmp2whd5t83AddCsv.test.tmp.mlir",
+              "from": "tmpuz5mljuxAddCsv.test.tmp.mlir",
               "to": "0_0_synth-lower-variadic.mlir",
               "status": "equiv"
             },
@@ -1613820,7 +1612821,7 @@
             },
             {
               "from": "0_9_synth-structural-hash.mlir",
-              "to": "tmpr1x9bbn4.synth.mlir",
+              "to": "tmp1veeblq_.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1613843,7 +1612844,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmpgpyjnofjMulSgn.test.tmp.mlir",
+              "from": "tmpls0vuw4dMulSgn.test.tmp.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1613944,96 +1612945,7 @@
             },
             {
               "from": "0_19_synth-structural-hash.mlir",
-              "to": "tmpovtpmna6.synth.mlir",
-              "status": "equiv"
-            }
-          ]
-        },
-        "behavioural_LeadZeroDet_16": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/ELAU/16/tests/Output/LeadZeroDet.test.tmp.opt.aig",
-          "gates": 106,
-          "num_inputs": 16,
-          "num_outputs": 16,
-          "depth": 18,
-          "area_asap7": 5,
-          "delay_asap7": 194,
-          "area_sky130": 446,
-          "delay_sky130": 1077,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU",
-          "tv_status": "pass",
-          "tv_total": 14,
-          "tv_verified": 14,
-          "tv_results": [
-            {
-              "from": "tmpj1ek91l7LeadZeroDet.test.tmp.mlir",
-              "to": "0_0_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_0_convert-comb-to-synth.mlir",
-              "to": "0_1_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_1_cse.mlir",
-              "to": "0_2_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_2_canonicalize.mlir",
-              "to": "0_3_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_3_convert-comb-to-synth.mlir",
-              "to": "0_4_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_4_cse.mlir",
-              "to": "0_5_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_5_canonicalize.mlir",
-              "to": "0_6_synth-lower-word-to-bits.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_6_synth-lower-word-to-bits.mlir",
-              "to": "0_7_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_7_cse.mlir",
-              "to": "0_8_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_8_synth-structural-hash.mlir",
-              "to": "0_9_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_9_canonicalize.mlir",
-              "to": "0_10_synth-maximum-and-cover.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_10_synth-maximum-and-cover.mlir",
-              "to": "0_11_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_11_synth-lower-variadic.mlir",
-              "to": "0_12_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_12_synth-structural-hash.mlir",
-              "to": "tmph5r41sad.synth.mlir",
+              "to": "tmps9fdnfwc.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1614056,7 +1612968,7 @@
           "tv_verified": 6,
           "tv_results": [
             {
-              "from": "tmpnusbj46dBin2Gray.test.tmp.mlir",
+              "from": "tmpnkgye0rgBin2Gray.test.tmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1614082,7 +1612994,7 @@
             },
             {
               "from": "0_4_canonicalize.mlir",
-              "to": "tmpe265r1yi.synth.mlir",
+              "to": "tmpunz8hb4a.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1614105,7 +1613017,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmpnzp2vjutmul.mlir",
+              "from": "tmpjel882lrmul.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1614216,7 +1613128,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpp78k0sri.synth.mlir",
+              "to": "tmpipxmy4w7.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1614239,7 +1613151,7 @@
           "tv_verified": 13,
           "tv_results": [
             {
-              "from": "tmp4qwa5q3jicmp.mlir",
+              "from": "tmpb8h_icuiicmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1614300,7 +1613212,7 @@
             },
             {
               "from": "0_11_synth-structural-hash.mlir",
-              "to": "tmp6z22ht9d.synth.mlir",
+              "to": "tmpdm7x8aez.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1614323,7 +1613235,7 @@
           "tv_verified": 13,
           "tv_results": [
             {
-              "from": "tmpufrduuzsadd.mlir",
+              "from": "tmpi2a20hufadd.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1614384,7 +1613296,7 @@
             },
             {
               "from": "0_11_synth-structural-hash.mlir",
-              "to": "tmpkimje9ei.synth.mlir",
+              "to": "tmpr6ga_bee.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1614407,7 +1613319,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmpy572s9_lsub.mlir",
+              "from": "tmpphble7j1sub.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1614488,7 +1613400,7 @@
             },
             {
               "from": "0_15_synth-structural-hash.mlir",
-              "to": "tmp4jb9w_8d.synth.mlir",
+              "to": "tmprozpeed0.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1614511,7 +1613423,7 @@
           "tv_verified": 15,
           "tv_results": [
             {
-              "from": "tmpq9se3zmabarrel_shifter.mlir",
+              "from": "tmpk1o9nuhgbarrel_shifter.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1614582,7 +1613494,7 @@
             },
             {
               "from": "0_13_synth-structural-hash.mlir",
-              "to": "tmpki2_xo8l.synth.mlir",
+              "to": "tmpmmrjyzbe.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1614605,7 +1613517,7 @@
           "tv_verified": 8,
           "tv_results": [
             {
-              "from": "tmp8borbzgvmux.mlir",
+              "from": "tmpxe5_t1pcmux.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "error"
             },
@@ -1614646,7 +1613558,7 @@
             },
             {
               "from": "0_7_synth-structural-hash.mlir",
-              "to": "tmptc8y_xvj.synth.mlir",
+              "to": "tmpsggi9tnl.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1614669,7 +1613581,7 @@
           "tv_verified": 12,
           "tv_results": [
             {
-              "from": "tmpqpyau1lkcomparator.mlir",
+              "from": "tmppt90btz5comparator.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1614725,7 +1613637,7 @@
             },
             {
               "from": "0_10_synth-structural-hash.mlir",
-              "to": "tmpsomoi3a9.synth.mlir",
+              "to": "tmps92ekhxr.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1614748,7 +1613660,7 @@
           "tv_verified": 6,
           "tv_results": [
             {
-              "from": "tmpa83d06_eparity.mlir",
+              "from": "tmp077wizj0parity.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1614774,7 +1613686,7 @@
             },
             {
               "from": "0_4_synth-structural-hash.mlir",
-              "to": "tmpopqwlowy.synth.mlir",
+              "to": "tmpegfp5f_j.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1614797,7 +1613709,7 @@
           "tv_verified": 11,
           "tv_results": [
             {
-              "from": "tmpu_c2z7qtalu.mlir",
+              "from": "tmpzgw49exxalu.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "error"
             },
@@ -1614883,7 +1613795,7 @@
             },
             {
               "from": "0_16_synth-structural-hash.mlir",
-              "to": "tmpdhcnsdmj.synth.mlir",
+              "to": "tmpam68rt3v.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1614906,7 +1613818,7 @@
           "tv_verified": 11,
           "tv_results": [
             {
-              "from": "tmpyvc0oklxbarrel_shifter.mlir",
+              "from": "tmpohmh3d3rbarrel_shifter.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1614957,7 +1613869,7 @@
             },
             {
               "from": "0_9_canonicalize.mlir",
-              "to": "tmprp_4c5j_.synth.mlir",
+              "to": "tmp7wnl2bu_.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1614980,7 +1613892,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmpb92mhpf_sub.mlir",
+              "from": "tmptyoj9a8tsub.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1615061,7 +1613973,7 @@
             },
             {
               "from": "0_15_synth-structural-hash.mlir",
-              "to": "tmpn6qwrrbe.synth.mlir",
+              "to": "tmpccaisgw5.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1615084,7 +1613996,7 @@
           "tv_verified": 13,
           "tv_results": [
             {
-              "from": "tmp0vwi4_n3icmp.mlir",
+              "from": "tmpr5qva4rxicmp.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1615145,7 +1614057,7 @@
             },
             {
               "from": "0_11_synth-structural-hash.mlir",
-              "to": "tmpfd9hbk1z.synth.mlir",
+              "to": "tmp7lr89hjn.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1615168,7 +1614080,7 @@
           "tv_verified": 13,
           "tv_results": [
             {
-              "from": "tmp42e58p1zadd.mlir",
+              "from": "tmpfmy279ekadd.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1615229,7 +1614141,7 @@
             },
             {
               "from": "0_11_synth-structural-hash.mlir",
-              "to": "tmp7_39419z.synth.mlir",
+              "to": "tmpp017uno_.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1615252,7 +1614164,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmp8ez7s37vmul.mlir",
+              "from": "tmptttmuw98mul.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1615353,7 +1614265,7 @@
             },
             {
               "from": "0_19_synth-structural-hash.mlir",
-              "to": "tmp195imbwd.synth.mlir",
+              "to": "tmpqp40cd9z.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1615376,7 +1614288,7 @@
           "tv_verified": 12,
           "tv_results": [
             {
-              "from": "tmphpa1l2q9comparator.mlir",
+              "from": "tmpt2m5udorcomparator.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1615432,7 +1614344,7 @@
             },
             {
               "from": "0_10_synth-structural-hash.mlir",
-              "to": "tmpl_zec_td.synth.mlir",
+              "to": "tmpav49_i4m.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1615455,7 +1614367,7 @@
           "tv_verified": 11,
           "tv_results": [
             {
-              "from": "tmpf2_mj8nwalu.mlir",
+              "from": "tmpqrgqv86dalu.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "error"
             },
@@ -1615541,7 +1614453,7 @@
             },
             {
               "from": "0_16_synth-structural-hash.mlir",
-              "to": "tmpmsgq41gg.synth.mlir",
+              "to": "tmpozrqpmi6.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1615564,7 +1614476,7 @@
           "tv_verified": 8,
           "tv_results": [
             {
-              "from": "tmpqo67j_8zmux.mlir",
+              "from": "tmptzyjnep4mux.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "error"
             },
@@ -1615605,7 +1614517,7 @@
             },
             {
               "from": "0_7_synth-structural-hash.mlir",
-              "to": "tmpda8h7jhy.synth.mlir",
+              "to": "tmp033c1cjd.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1615628,7 +1614540,7 @@
           "tv_verified": 5,
           "tv_results": [
             {
-              "from": "tmp7hxcv3k2parity.mlir",
+              "from": "tmpbct691nkparity.mlir",
               "to": "0_0_convert-comb-to-synth.mlir",
               "status": "equiv"
             },
@@ -1615649,7 +1614561,7 @@
             },
             {
               "from": "0_3_canonicalize.mlir",
-              "to": "tmp_jvjbf5u.synth.mlir",
+              "to": "tmp1h926iqn.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1615672,7 +1614584,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmpt23sffpqMulThreeSgn.mlir",
+              "from": "tmp781jqbuiMulThreeSgn.mlir",
               "to": "0_0_synth-lower-variadic.mlir",
               "status": "equiv"
             },
@@ -1615788,7 +1614700,7 @@
             },
             {
               "from": "0_22_synth-structural-hash.mlir",
-              "to": "tmpq5c2_nul.synth.mlir",
+              "to": "tmpsi86k6tj.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1615811,7 +1614723,7 @@
           "tv_verified": 19,
           "tv_results": [
             {
-              "from": "tmpuoz_h9jiCarrySaveSelect.mlir",
+              "from": "tmpy4be4hdiCarrySaveSelect.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1615922,7 +1614834,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpigalubgj.synth.mlir",
+              "to": "tmpm_i9wfue.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1615945,7 +1614857,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmp13bbia5eDotProduct.mlir",
+              "from": "tmpmt1xfiq3DotProduct.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1616056,7 +1614968,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpm_696j80.synth.mlir",
+              "to": "tmpudzjoqkr.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1616079,7 +1614991,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmpfjtulrwbAddMulSgn.mlir",
+              "from": "tmpeb5z4r8nAddMulSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1616190,7 +1615102,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmp4g7ibs0w.synth.mlir",
+              "to": "tmpci_vr_l4.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1616213,7 +1615125,7 @@
           "tv_verified": 15,
           "tv_results": [
             {
-              "from": "tmphy67jwm9AddThree.mlir",
+              "from": "tmpmmyi9zztAddThree.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1616284,7 +1615196,7 @@
             },
             {
               "from": "0_13_synth-structural-hash.mlir",
-              "to": "tmpl_e6vf_4.synth.mlir",
+              "to": "tmpn9a677vh.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1616307,7 +1615219,7 @@
           "tv_verified": 16,
           "tv_results": [
             {
-              "from": "tmpov9l34wcAddThreeSgn.mlir",
+              "from": "tmpjid74evgAddThreeSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1616383,7 +1615295,7 @@
             },
             {
               "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmpxnbqsbve.synth.mlir",
+              "to": "tmp33yqrvqj.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1616406,7 +1615318,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmp9a6bnkgvFmaSgn.mlir",
+              "from": "tmpf7wihi46FmaSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1616517,7 +1615429,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpr3hkh_n5.synth.mlir",
+              "to": "tmpdgnwacc8.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1616540,7 +1615452,7 @@
           "tv_verified": 20,
           "tv_results": [
             {
-              "from": "tmp06__5ekqSqrSgn.mlir",
+              "from": "tmpri88dwixSqrSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1616656,7 +1615568,7 @@
             },
             {
               "from": "0_22_synth-structural-hash.mlir",
-              "to": "tmpbnvx_trt.synth.mlir",
+              "to": "tmppwvjkv85.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1616679,7 +1615591,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmpdaajoxfhFma.mlir",
+              "from": "tmpxof80d2yFma.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1616790,7 +1615702,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmp19h1iz_d.synth.mlir",
+              "to": "tmp5jvc210r.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1616813,7 +1615725,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmp99jnwx1uDotProductSgn.mlir",
+              "from": "tmphf36cjqjDotProductSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1616924,7 +1615836,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpj46sjrvc.synth.mlir",
+              "to": "tmpda1nab37.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1616947,7 +1615859,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmplktac5gxAddMulUns.mlir",
+              "from": "tmpywfyw2vaAddMulUns.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1617053,7 +1615965,7 @@
             },
             {
               "from": "0_20_synth-structural-hash.mlir",
-              "to": "tmpwt7m4ysx.synth.mlir",
+              "to": "tmp0ui68fpl.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1617076,7 +1615988,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmp7ktcqzqrFmaShareSgn.mlir",
+              "from": "tmpnfzakkyqFmaShareSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1617187,7 +1616099,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmp82ub5jf_.synth.mlir",
+              "to": "tmp6c70u49p.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1617210,7 +1616122,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmp86rtn832MulAddUns.mlir",
+              "from": "tmp7kebitneMulAddUns.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1617321,7 +1616233,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpeckkaad6.synth.mlir",
+              "to": "tmpng04v5ta.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1617344,7 +1616256,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmp4bn6nbavMulAddSgn.mlir",
+              "from": "tmpdepv7dqwMulAddSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1617455,7 +1616367,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpv0h4zxmt.synth.mlir",
+              "to": "tmpt_3ooirf.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1617478,7 +1616390,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmpap8k8as2FmaaSgn.mlir",
+              "from": "tmp6ffs0jbjFmaaSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1617589,7 +1616501,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpqla8962r.synth.mlir",
+              "to": "tmph2yptik7.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1617612,7 +1616524,7 @@
           "tv_verified": 19,
           "tv_results": [
             {
-              "from": "tmp9kkzlnqjFmaShare.mlir",
+              "from": "tmpfwh1x9tqFmaShare.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1617728,106 +1616640,7 @@
             },
             {
               "from": "0_22_synth-structural-hash.mlir",
-              "to": "tmpml12mba9.synth.mlir",
-              "status": "equiv"
-            }
-          ]
-        },
-        "AddMop_48": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/DatapathBench/48/tests/Output/AddMop.test.tmp.opt.aig",
-          "gates": 1545,
-          "num_inputs": 192,
-          "num_outputs": 48,
-          "depth": 22,
-          "area_asap7": 78,
-          "delay_asap7": 373,
-          "area_sky130": 8726,
-          "delay_sky130": 2188,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "DatapathBench",
-          "tv_status": "pass",
-          "tv_total": 16,
-          "tv_verified": 16,
-          "tv_results": [
-            {
-              "from": "tmplw587nviAddMop.mlir",
-              "to": "0_0_convert-comb-to-datapath.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_0_convert-comb-to-datapath.mlir",
-              "to": "0_1_convert-datapath-to-comb.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_1_convert-datapath-to-comb.mlir",
-              "to": "0_2_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_2_canonicalize.mlir",
-              "to": "0_3_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_3_convert-comb-to-synth.mlir",
-              "to": "0_4_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_4_cse.mlir",
-              "to": "0_5_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_5_canonicalize.mlir",
-              "to": "0_6_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_6_synth-lower-variadic.mlir",
-              "to": "0_7_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_7_convert-comb-to-synth.mlir",
-              "to": "0_8_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_8_cse.mlir",
-              "to": "0_9_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_9_canonicalize.mlir",
-              "to": "0_10_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_10_synth-lower-variadic.mlir",
-              "to": "0_11_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_11_synth-structural-hash.mlir",
-              "to": "0_12_synth-maximum-and-cover.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_12_synth-maximum-and-cover.mlir",
-              "to": "0_13_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_13_synth-lower-variadic.mlir",
-              "to": "0_14_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmp9cw9vps_.synth.mlir",
+              "to": "tmp1hlt0l2s.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1617850,7 +1616663,7 @@
           "tv_verified": 14,
           "tv_results": [
             {
-              "from": "tmpb0ejb4heAlphaBlend.mlir",
+              "from": "tmph7gmxkxkAlphaBlend.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1617961,7 +1616774,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpv3bb3zpy.synth.mlir",
+              "to": "tmp0rjyxl0f.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1617984,7 +1616797,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmpft588wpxCarrySaveCompare.mlir",
+              "from": "tmpnl_v8sr3CarrySaveCompare.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1618095,7 +1616908,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpmwqh6h2p.synth.mlir",
+              "to": "tmpq73m18gt.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1618118,7 +1616931,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmpafrmue22MulThree.mlir",
+              "from": "tmpcryfpjvpMulThree.mlir",
               "to": "0_0_synth-lower-variadic.mlir",
               "status": "equiv"
             },
@@ -1618234,7 +1617047,7 @@
             },
             {
               "from": "0_22_synth-structural-hash.mlir",
-              "to": "tmp907n0u0c.synth.mlir",
+              "to": "tmpst0hoqqu.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1618257,7 +1617070,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmpyb1hnktbFmaa.mlir",
+              "from": "tmpqkd3zfoiFmaa.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1618368,7 +1617181,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpypqeovxl.synth.mlir",
+              "to": "tmpo6jiistq.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1618391,7 +1617204,7 @@
           "tv_verified": 16,
           "tv_results": [
             {
-              "from": "tmpbs1uiadkSqrUns.mlir",
+              "from": "tmphptu_3afSqrUns.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1618477,7 +1617290,7 @@
             },
             {
               "from": "0_16_synth-structural-hash.mlir",
-              "to": "tmpnq7xbebs.synth.mlir",
+              "to": "tmpp71m05bi.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1618500,7 +1617313,7 @@
           "tv_verified": 20,
           "tv_results": [
             {
-              "from": "tmpahj3puffFmaa.mlir",
+              "from": "tmp9vz9u2v1Fmaa.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1618606,7 +1617419,7 @@
             },
             {
               "from": "0_20_synth-structural-hash.mlir",
-              "to": "tmp1vs2bu33.synth.mlir",
+              "to": "tmp1rl52z0f.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1618629,7 +1617442,7 @@
           "tv_verified": 22,
           "tv_results": [
             {
-              "from": "tmpu6krv42cSqrSgn.mlir",
+              "from": "tmpecfv5hz4SqrSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1618745,7 +1617558,7 @@
             },
             {
               "from": "0_22_synth-structural-hash.mlir",
-              "to": "tmpjoa9favr.synth.mlir",
+              "to": "tmp53uge0ei.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1618768,7 +1617581,7 @@
           "tv_verified": 19,
           "tv_results": [
             {
-              "from": "tmp4glird3xFmaShareSgn.mlir",
+              "from": "tmpxhnyv9vdFmaShareSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1618879,7 +1617692,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpqf21u8ac.synth.mlir",
+              "to": "tmpmukmr5nu.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1618902,7 +1617715,7 @@
           "tv_verified": 21,
           "tv_results": [
             {
-              "from": "tmpj2ug66k_FmaShare.mlir",
+              "from": "tmp0oq6w937FmaShare.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1619013,7 +1617826,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmppuonrz_8.synth.mlir",
+              "to": "tmprl7bm1v0.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1619036,7 +1617849,7 @@
           "tv_verified": 16,
           "tv_results": [
             {
-              "from": "tmp6r48umntAddThreeSgn.mlir",
+              "from": "tmp7hu88_6mAddThreeSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1619112,106 +1617925,7 @@
             },
             {
               "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmp5yg0476i.synth.mlir",
-              "status": "equiv"
-            }
-          ]
-        },
-        "AddMop_16": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_circt/comb/DatapathBench/16/tests/Output/AddMop.test.tmp.opt.aig",
-          "gates": 369,
-          "num_inputs": 64,
-          "num_outputs": 16,
-          "depth": 19,
-          "area_asap7": 17,
-          "delay_asap7": 329,
-          "area_sky130": 2107,
-          "delay_sky130": 1861,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "DatapathBench",
-          "tv_status": "pass",
-          "tv_total": 16,
-          "tv_verified": 16,
-          "tv_results": [
-            {
-              "from": "tmp3x3z5cnzAddMop.mlir",
-              "to": "0_0_convert-comb-to-datapath.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_0_convert-comb-to-datapath.mlir",
-              "to": "0_1_convert-datapath-to-comb.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_1_convert-datapath-to-comb.mlir",
-              "to": "0_2_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_2_canonicalize.mlir",
-              "to": "0_3_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_3_convert-comb-to-synth.mlir",
-              "to": "0_4_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_4_cse.mlir",
-              "to": "0_5_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_5_canonicalize.mlir",
-              "to": "0_6_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_6_synth-lower-variadic.mlir",
-              "to": "0_7_convert-comb-to-synth.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_7_convert-comb-to-synth.mlir",
-              "to": "0_8_cse.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_8_cse.mlir",
-              "to": "0_9_canonicalize.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_9_canonicalize.mlir",
-              "to": "0_10_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_10_synth-lower-variadic.mlir",
-              "to": "0_11_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_11_synth-structural-hash.mlir",
-              "to": "0_12_synth-maximum-and-cover.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_12_synth-maximum-and-cover.mlir",
-              "to": "0_13_synth-lower-variadic.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_13_synth-lower-variadic.mlir",
-              "to": "0_14_synth-structural-hash.mlir",
-              "status": "equiv"
-            },
-            {
-              "from": "0_14_synth-structural-hash.mlir",
-              "to": "tmp0pncw2bt.synth.mlir",
+              "to": "tmpazriqslm.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1619234,7 +1617948,7 @@
           "tv_verified": 20,
           "tv_results": [
             {
-              "from": "tmpknd0n8b7AddMulUns.mlir",
+              "from": "tmpwv4lzy1aAddMulUns.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1619345,7 +1618059,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmp5yc7q67v.synth.mlir",
+              "to": "tmpmdjqv2rc.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1619368,7 +1618082,7 @@
           "tv_verified": 20,
           "tv_results": [
             {
-              "from": "tmpahlnp0iwMulAddUns.mlir",
+              "from": "tmp983u0gqfMulAddUns.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1619474,7 +1618188,7 @@
             },
             {
               "from": "0_20_synth-structural-hash.mlir",
-              "to": "tmp74bvjcv5.synth.mlir",
+              "to": "tmpfu7uup8h.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1619497,7 +1618211,7 @@
           "tv_verified": 21,
           "tv_results": [
             {
-              "from": "tmpqmkl_39fMulThreeSgn.mlir",
+              "from": "tmp9dajk488MulThreeSgn.mlir",
               "to": "0_0_synth-lower-variadic.mlir",
               "status": "equiv"
             },
@@ -1619613,7 +1618327,7 @@
             },
             {
               "from": "0_22_synth-structural-hash.mlir",
-              "to": "tmpjvryg8_t.synth.mlir",
+              "to": "tmpqd0enn4m.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1619636,7 +1618350,7 @@
           "tv_verified": 19,
           "tv_results": [
             {
-              "from": "tmpqgxbk0p_MulAddSgn.mlir",
+              "from": "tmps0xtm0riMulAddSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1619742,7 +1618456,7 @@
             },
             {
               "from": "0_20_synth-structural-hash.mlir",
-              "to": "tmpka4mh526.synth.mlir",
+              "to": "tmpoj3ii3ih.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1619765,7 +1618479,7 @@
           "tv_verified": 16,
           "tv_results": [
             {
-              "from": "tmpqni5izxqAlphaBlend.mlir",
+              "from": "tmph5w669tyAlphaBlend.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1619871,7 +1618585,7 @@
             },
             {
               "from": "0_20_synth-structural-hash.mlir",
-              "to": "tmpnscpwwax.synth.mlir",
+              "to": "tmpk6zxeh8f.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1619894,7 +1618608,7 @@
           "tv_verified": 15,
           "tv_results": [
             {
-              "from": "tmp_087kp7fAddThree.mlir",
+              "from": "tmpil6mqlk1AddThree.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1619965,7 +1618679,7 @@
             },
             {
               "from": "0_13_synth-structural-hash.mlir",
-              "to": "tmpgje6hnlt.synth.mlir",
+              "to": "tmp578zjy2j.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1619988,7 +1618702,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmp6tvrzfjmDotProductSgn.mlir",
+              "from": "tmpv5jn1ewkDotProductSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1620094,7 +1618808,7 @@
             },
             {
               "from": "0_20_synth-structural-hash.mlir",
-              "to": "tmpa6dxxr78.synth.mlir",
+              "to": "tmppqnv0z41.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1620117,7 +1618831,7 @@
           "tv_verified": 19,
           "tv_results": [
             {
-              "from": "tmpe2ff_34vAddMulSgn.mlir",
+              "from": "tmpkjvur8k8AddMulSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1620228,7 +1618942,7 @@
             },
             {
               "from": "0_21_synth-structural-hash.mlir",
-              "to": "tmpy120k9gx.synth.mlir",
+              "to": "tmp0k1esacr.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1620251,7 +1618965,7 @@
           "tv_verified": 19,
           "tv_results": [
             {
-              "from": "tmpfpnw50e_Fma.mlir",
+              "from": "tmpekc8ld0jFma.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1620352,7 +1619066,7 @@
             },
             {
               "from": "0_19_synth-structural-hash.mlir",
-              "to": "tmp3sr1n2lq.synth.mlir",
+              "to": "tmpqztz2jhr.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1620375,7 +1619089,7 @@
           "tv_verified": 17,
           "tv_results": [
             {
-              "from": "tmpok9u_jweSqrUns.mlir",
+              "from": "tmpbplgg2n9SqrUns.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1620461,7 +1619175,7 @@
             },
             {
               "from": "0_16_synth-structural-hash.mlir",
-              "to": "tmpza0dfjvk.synth.mlir",
+              "to": "tmpgxvdbaly.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1620484,7 +1619198,7 @@
           "tv_verified": 19,
           "tv_results": [
             {
-              "from": "tmp6t3oeogpCarrySaveCompare.mlir",
+              "from": "tmp8k314g60CarrySaveCompare.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1620585,7 +1619299,7 @@
             },
             {
               "from": "0_19_synth-structural-hash.mlir",
-              "to": "tmpdtw44e9k.synth.mlir",
+              "to": "tmp_ddpceb1.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1620608,7 +1619322,7 @@
           "tv_verified": 20,
           "tv_results": [
             {
-              "from": "tmp_9c2meprCarrySaveSelect.mlir",
+              "from": "tmpfr7zhwahCarrySaveSelect.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1620714,7 +1619428,7 @@
             },
             {
               "from": "0_20_synth-structural-hash.mlir",
-              "to": "tmp8fj_f_cy.synth.mlir",
+              "to": "tmpowo87nif.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1620737,7 +1619451,7 @@
           "tv_verified": 21,
           "tv_results": [
             {
-              "from": "tmpw8a1eml5MulThree.mlir",
+              "from": "tmp399pg7_iMulThree.mlir",
               "to": "0_0_synth-lower-variadic.mlir",
               "status": "equiv"
             },
@@ -1620853,7 +1619567,7 @@
             },
             {
               "from": "0_22_synth-structural-hash.mlir",
-              "to": "tmpkl46uts2.synth.mlir",
+              "to": "tmpgy75unnc.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1620876,7 +1619590,7 @@
           "tv_verified": 19,
           "tv_results": [
             {
-              "from": "tmpi8t51v_kDotProduct.mlir",
+              "from": "tmp3gwpgnnnDotProduct.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1620982,7 +1619696,7 @@
             },
             {
               "from": "0_20_synth-structural-hash.mlir",
-              "to": "tmp6uniopjg.synth.mlir",
+              "to": "tmpm2nd95ja.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1621005,7 +1619719,7 @@
           "tv_verified": 19,
           "tv_results": [
             {
-              "from": "tmp2ue3gutjFmaaSgn.mlir",
+              "from": "tmpxbh6yarvFmaaSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1621111,7 +1619825,7 @@
             },
             {
               "from": "0_20_synth-structural-hash.mlir",
-              "to": "tmpffapcdcm.synth.mlir",
+              "to": "tmp1tjcpgtb.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1621134,7 +1619848,7 @@
           "tv_verified": 18,
           "tv_results": [
             {
-              "from": "tmpr0th7tthFmaSgn.mlir",
+              "from": "tmpcm_dsg7qFmaSgn.mlir",
               "to": "0_0_convert-comb-to-datapath.mlir",
               "status": "equiv"
             },
@@ -1621235,7 +1619949,7 @@
             },
             {
               "from": "0_19_synth-structural-hash.mlir",
-              "to": "tmpodlxn136.synth.mlir",
+              "to": "tmpjju9h9b9.synth.mlir",
               "status": "equiv"
             }
           ]
@@ -1621244,20 +1619958,6 @@
     },
     "yosys": {
       "benchmarks": {
-        "behavioural_LeadOneDet_48": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/48/tests/Output/LeadOneDet.test.tmp.opt.aig",
-          "gates": 425,
-          "num_inputs": 48,
-          "num_outputs": 48,
-          "depth": 52,
-          "area_asap7": 17,
-          "delay_asap7": 563,
-          "area_sky130": 1535,
-          "delay_sky130": 3552,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU"
-        },
         "behavioural_DecC_48": {
           "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/48/tests/Output/DecC.test.tmp.opt.aig",
           "gates": 331,
@@ -1621268,20 +1619968,6 @@
           "delay_asap7": 371,
           "area_sky130": 1460,
           "delay_sky130": 2820,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU"
-        },
-        "behavioural_LeadZeroDet_48": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/48/tests/Output/LeadZeroDet.test.tmp.opt.aig",
-          "gates": 425,
-          "num_inputs": 48,
-          "num_outputs": 48,
-          "depth": 52,
-          "area_asap7": 17,
-          "delay_asap7": 567,
-          "area_sky130": 1499,
-          "delay_sky130": 3616,
           "success": true,
           "benchmark_track": "comb",
           "category": "ELAU"
@@ -1621440,20 +1620126,6 @@
           "benchmark_track": "comb",
           "category": "ELAU"
         },
-        "behavioural_Cnt_48": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/48/tests/Output/Cnt.test.tmp.opt.aig",
-          "gates": 110,
-          "num_inputs": 18,
-          "num_outputs": 5,
-          "depth": 28,
-          "area_asap7": 4,
-          "delay_asap7": 376,
-          "area_sky130": 599,
-          "delay_sky130": 2270,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU"
-        },
         "behavioural_RedXor_48": {
           "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/48/tests/Output/RedXor.test.tmp.opt.aig",
           "gates": 141,
@@ -1621534,20 +1620206,6 @@
           "delay_asap7": 68,
           "area_sky130": 2088,
           "delay_sky130": 322,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU"
-        },
-        "behavioural_AddMop_48": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/48/tests/Output/AddMop.test.tmp.opt.aig",
-          "gates": 1122,
-          "num_inputs": 192,
-          "num_outputs": 48,
-          "depth": 29,
-          "area_asap7": 51,
-          "delay_asap7": 475,
-          "area_sky130": 6507,
-          "delay_sky130": 2768,
           "success": true,
           "benchmark_track": "comb",
           "category": "ELAU"
@@ -1621674,20 +1620332,6 @@
           "delay_asap7": 68,
           "area_sky130": 36,
           "delay_sky130": 338,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU"
-        },
-        "behavioural_LeadSignDet_48": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/48/tests/Output/LeadSignDet.test.tmp.opt.aig",
-          "gates": 555,
-          "num_inputs": 48,
-          "num_outputs": 48,
-          "depth": 53,
-          "area_asap7": 26,
-          "delay_asap7": 631,
-          "area_sky130": 2321,
-          "delay_sky130": 3304,
           "success": true,
           "benchmark_track": "comb",
           "category": "ELAU"
@@ -1621874,20 +1620518,6 @@
           "benchmark_track": "comb",
           "category": "ELAU"
         },
-        "behavioural_Log2_48": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/48/tests/Output/Log2.test.tmp.opt.aig",
-          "gates": 304,
-          "num_inputs": 48,
-          "num_outputs": 6,
-          "depth": 47,
-          "area_asap7": 9,
-          "delay_asap7": 514,
-          "area_sky130": 765,
-          "delay_sky130": 3013,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU"
-        },
         "behavioural_IncC_48": {
           "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/48/tests/Output/IncC.test.tmp.opt.aig",
           "gates": 208,
@@ -1621986,20 +1620616,6 @@
           "benchmark_track": "comb",
           "category": "ELAU"
         },
-        "behavioural_LeadOneDet_16": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/16/tests/Output/LeadOneDet.test.tmp.opt.aig",
-          "gates": 107,
-          "num_inputs": 16,
-          "num_outputs": 16,
-          "depth": 18,
-          "area_asap7": 5,
-          "delay_asap7": 190,
-          "area_sky130": 459,
-          "delay_sky130": 1165,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU"
-        },
         "behavioural_RedOr_16": {
           "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/16/tests/Output/RedOr.test.tmp.opt.aig",
           "gates": 15,
@@ -1622010,20 +1620626,6 @@
           "delay_asap7": 91,
           "area_sky130": 43,
           "delay_sky130": 668,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU"
-        },
-        "behavioural_Cnt_16": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/16/tests/Output/Cnt.test.tmp.opt.aig",
-          "gates": 110,
-          "num_inputs": 18,
-          "num_outputs": 5,
-          "depth": 28,
-          "area_asap7": 4,
-          "delay_asap7": 376,
-          "area_sky130": 599,
-          "delay_sky130": 2270,
           "success": true,
           "benchmark_track": "comb",
           "category": "ELAU"
@@ -1622052,20 +1620654,6 @@
           "delay_asap7": 68,
           "area_sky130": 36,
           "delay_sky130": 338,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU"
-        },
-        "behavioural_LeadSignDet_16": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/16/tests/Output/LeadSignDet.test.tmp.opt.aig",
-          "gates": 143,
-          "num_inputs": 16,
-          "num_outputs": 16,
-          "depth": 19,
-          "area_asap7": 7,
-          "delay_asap7": 254,
-          "area_sky130": 704,
-          "delay_sky130": 1403,
           "success": true,
           "benchmark_track": "comb",
           "category": "ELAU"
@@ -1622392,20 +1620980,6 @@
           "benchmark_track": "comb",
           "category": "ELAU"
         },
-        "behavioural_AddMop_16": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/16/tests/Output/AddMop.test.tmp.opt.aig",
-          "gates": 347,
-          "num_inputs": 64,
-          "num_outputs": 16,
-          "depth": 23,
-          "area_asap7": 15,
-          "delay_asap7": 335,
-          "area_sky130": 1964,
-          "delay_sky130": 1992,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU"
-        },
         "behavioural_SumZeroDet_16": {
           "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/16/tests/Output/SumZeroDet.test.tmp.opt.aig",
           "gates": 156,
@@ -1622430,20 +1621004,6 @@
           "delay_asap7": 378,
           "area_sky130": 1238,
           "delay_sky130": 2557,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU"
-        },
-        "behavioural_Log2_16": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/16/tests/Output/Log2.test.tmp.opt.aig",
-          "gates": 68,
-          "num_inputs": 16,
-          "num_outputs": 4,
-          "depth": 15,
-          "area_asap7": 2,
-          "delay_asap7": 166,
-          "area_sky130": 183,
-          "delay_sky130": 874,
           "success": true,
           "benchmark_track": "comb",
           "category": "ELAU"
@@ -1622556,20 +1621116,6 @@
           "delay_asap7": 620,
           "area_sky130": 13075,
           "delay_sky130": 3755,
-          "success": true,
-          "benchmark_track": "comb",
-          "category": "ELAU"
-        },
-        "behavioural_LeadZeroDet_16": {
-          "filename": "/home/runner/work/circt-synth-tracker/circt-synth-tracker/build_yosys/comb/ELAU/16/tests/Output/LeadZeroDet.test.tmp.opt.aig",
-          "gates": 107,
-          "num_inputs": 16,
-          "num_outputs": 16,
-          "depth": 18,
-          "area_asap7": 5,
-          "delay_asap7": 194,
-          "area_sky130": 450,
-          "delay_sky130": 1100,
           "success": true,
           "benchmark_track": "comb",
           "category": "ELAU"
