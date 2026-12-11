@@ -58,7 +58,7 @@ jobs:
           echo "base_sha=$BASE_SHA" >> $GITHUB_OUTPUT
           echo "head_sha=$HEAD_SHA" >> $GITHUB_OUTPUT
           echo "pr_title=$PR_TITLE" >> $GITHUB_OUTPUT
-          # Save the PR diff to be applied on top of the artifact commit
+          # Save the PR diff to be applied on top of the PR base commit
           gh pr diff "$PR_NUMBER" --repo llvm/circt > "$GITHUB_WORKSPACE/pr.patch"
           if [ ! -s "$GITHUB_WORKSPACE/pr.patch" ]; then
             echo "::error::PR diff is empty or could not be retrieved for PR #$PR_NUMBER"
@@ -149,10 +149,10 @@ jobs:
           uv sync
           uv run prepare
 
-      - name: Build CIRCT at artifact SHA (before)
+      - name: Build CIRCT at PR base SHA (before)
         uses: ./tracker/.github/actions/build-circt-at-sha
         with:
-          ref: ${{ env.ARTIFACT_SHA }}
+          ref: ${{ steps.pr-info.outputs.base_sha }}
           checkout_path: circt-base
           build_path: circt-base/build
           mlir_dir: ${{ env.MLIR_DIR }}
@@ -191,10 +191,10 @@ jobs:
           aggregate-results --tool 'circt-*-pass' --version "$BEFORE_VERSION" --results-dir build_pass_before/circt -o circt-base.json
           aggregate-results --tool 'abc-*-pass' --version "$BEFORE_VERSION" --results-dir build_pass_before/abc -o abc-base.json
 
-      - name: Build CIRCT at artifact SHA + PR diff (after)
+      - name: Build CIRCT at PR base SHA + PR diff (after)
         uses: ./tracker/.github/actions/build-circt-at-sha
         with:
-          ref: ${{ env.ARTIFACT_SHA }}
+          ref: ${{ steps.pr-info.outputs.base_sha }}
           checkout_path: circt-pr
           build_path: circt-pr/build
           mlir_dir: ${{ env.MLIR_DIR }}
@@ -254,7 +254,7 @@ jobs:
             --after-version "${CIRCT_VERSION_AFTER}" \
             --pr-number "$PR_NUMBER" \
             --pr-title "$PR_TITLE" \
-            --base-sha "$ARTIFACT_SHA" \
+            --base-sha "${{ steps.pr-info.outputs.base_sha }}" \
             --head-sha "$HEAD_SHA" \
             --markdown-out pr-pass-compare.md \
             --html-out pr-pass-compare.html
@@ -274,7 +274,7 @@ jobs:
             echo "| | Base | PR |"
             echo "|---|---|---|"
             printf "| Commit | \`%.8s\` | \`%.8s\` |\n" \
-              "$ARTIFACT_SHA" \
+              "${{ steps.pr-info.outputs.base_sha }}" \
               "$HEAD_SHA"
             echo "| Version | \`${CIRCT_VERSION_BEFORE}\` | \`${CIRCT_VERSION_AFTER}\` |"
             echo ""
@@ -290,7 +290,7 @@ jobs:
             const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
             const prNumber = '${{ inputs.pr_number }}';
             const prTitle = '${{ steps.pr-info.outputs.pr_title }}';
-            const baseSha = '${{ env.ARTIFACT_SHA }}'.slice(0, 8);
+            const baseSha = '${{ steps.pr-info.outputs.base_sha }}'.slice(0, 8);
             const headSha = '${{ steps.pr-info.outputs.head_sha }}'.slice(0, 8);
             const baseVer = process.env.CIRCT_VERSION_BEFORE || 'unknown';
             const prVer = process.env.CIRCT_VERSION_AFTER || 'unknown';
