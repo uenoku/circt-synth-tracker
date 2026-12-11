@@ -125,7 +125,7 @@ jobs:
           echo "PR: $PR_NUMBER - $PR_TITLE"
           echo "Base: ${BASE_SHA:0:8}"
           echo "Head: ${HEAD_SHA:0:8}"
-          # Save the PR diff to be applied on top of the artifact commit
+          # Save the PR diff to be applied on top of the PR base commit
           gh pr diff "$PR_NUMBER" --repo llvm/circt > "$GITHUB_WORKSPACE/pr.patch"
           if [ ! -s "$GITHUB_WORKSPACE/pr.patch" ]; then
             echo "::error::PR diff is empty or could not be retrieved for PR #$PR_NUMBER"
@@ -165,10 +165,10 @@ jobs:
           BITWUZLA_CACHE_DIR: /tmp/bitwuzla-cache
         run: bash tracker/.github/scripts/install-bitwuzla.sh
 
-      - name: Build CIRCT at artifact SHA (before)
+      - name: Build CIRCT at PR base SHA (before)
         uses: ./.github/actions/build-circt-at-sha
         with:
-          ref: ${{ env.ARTIFACT_SHA }}
+          ref: ${{ steps.pr-info.outputs.base_sha }}
           checkout_path: circt-base
           build_path: circt-base/build
           mlir_dir: ${{ env.MLIR_DIR }}
@@ -196,10 +196,10 @@ jobs:
           aggregate-results --tool "base" --version "$BEFORE_VERSION" \
             --results-dir build_before -o before-summary.json
 
-      - name: Build CIRCT at artifact SHA + PR diff (after)
+      - name: Build CIRCT at PR base SHA + PR diff (after)
         uses: ./.github/actions/build-circt-at-sha
         with:
-          ref: ${{ env.ARTIFACT_SHA }}
+          ref: ${{ steps.pr-info.outputs.base_sha }}
           checkout_path: circt-pr
           build_path: circt-pr/build
           mlir_dir: ${{ env.MLIR_DIR }}
@@ -250,7 +250,7 @@ jobs:
             echo "| | Before | After |"
             echo "|---|---|---|"
             printf "| Commit | \`%.8s\` | \`%.8s\` |\n" \
-              "$ARTIFACT_SHA" \
+              "${{ steps.pr-info.outputs.base_sha }}" \
               "${{ steps.pr-info.outputs.head_sha }}"
             echo "| Version | \`${CIRCT_VERSION_BEFORE}\` | \`${CIRCT_VERSION_AFTER}\` |"
             echo ""
@@ -280,7 +280,7 @@ jobs:
             }
             const prNumber = '${{ inputs.pr_number }}';
             const prTitle = '${{ steps.pr-info.outputs.pr_title }}';
-            const baseSha = '${{ env.ARTIFACT_SHA }}'.slice(0, 8);
+            const baseSha = '${{ steps.pr-info.outputs.base_sha }}'.slice(0, 8);
             const headSha = '${{ steps.pr-info.outputs.head_sha }}'.slice(0, 8);
             const beforeVer = process.env.CIRCT_VERSION_BEFORE || 'unknown';
             const afterVer = process.env.CIRCT_VERSION_AFTER || 'unknown';
